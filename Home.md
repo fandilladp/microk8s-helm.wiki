@@ -103,5 +103,3 @@ microk8s enable dashboard dns helm3 metallb prometheus rbac
 ```
 
 ---
-
-That should be a more organized and reader-friendly README for your MicroK8s setup. Modify as necessary to fit your requirements!
